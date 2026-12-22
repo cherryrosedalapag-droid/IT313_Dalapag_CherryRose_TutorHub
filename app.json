@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "TutorHub",
+    "slug": "tutorhub-cherryrose",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6B3524",
+        "foregroundImage": "./assets/logo.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.cherryrose.tutorhub"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#6B3524",
+          "image": "./assets/logo.png",
+          "imageWidth": 200
+        }
+      ],
+      "expo-asset",
+      "expo-image-picker",
+      "expo-location",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1ca3f7e5-9c42-4c0e-a2d4-bc61e1ff8508"
+      }
+    },
+    "owner": "cherry_52"
+  }
+}
