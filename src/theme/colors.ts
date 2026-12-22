@@ -8,7 +8,7 @@ export const colors = {
   textSecondary: '#806C61',
   border: '#E7D6CA',
   error: '#DC2626',
-  success: '#16A34A',
+  success: '#3ca86486',
   warning: '#D97706',
   white: '#FFFFFF',
   black: '#000000',
