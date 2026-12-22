@@ -12,7 +12,7 @@ TutorHub is a mobile application designed to help students discover, browse, and
 | Course | IT313 - Mobile Programming |
 | Student | Cherry Rose Dalapag |
 | Institution | University of Science and Technology of Southern Philippines |
-| Campus | Villanueva Campus |
+| Campus | Villanueva campus |
 | Instructor | Jomar C. Llevado, MIT |
 | Version | 1.0.0 |
 | Platform | Android |
@@ -31,7 +31,7 @@ TutorHub is a mobile application designed to help students discover, browse, and
 - Book tutoring sessions with form validation
 - View personal bookings
 - Cancel existing bookings
-- Location-based check-in within 200 meters
+- Location-based check-in within 200 Meters
 - Schedule and cancel session reminders
 - Manage student profile photos
 - Loading, empty, and error states
